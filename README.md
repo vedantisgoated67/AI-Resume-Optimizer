@@ -52,20 +52,6 @@ resume_optimizer/
 └── templates/
     ├── resume_template.txt       # Resume template (extendable)
     └── cover_letter_template.txt # Cover letter template (extendable)
-```
-
----
-
-## 🖼️ Demo
-
-> 📸 *Add your screenshots or a GIF walkthrough here*
-
-```
-[ Screenshot: Resume upload + Job description input ]
-[ Screenshot: ATS Score metric with matched/missing keywords ]
-[ Screenshot: Optimized resume output ]
-[ Screenshot: Generated cover letter ]
-```
 
 ---
 
@@ -188,12 +174,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-## 👤 Author
-
-**Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
-
----
-
-> ⭐ If this project helped you land an interview, consider giving it a star!
+## 👤 Author - Vedant Thapa
